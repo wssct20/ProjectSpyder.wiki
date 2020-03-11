@@ -1,6 +1,6 @@
 # Client Setup
 
-If you want to add a client please read [How to add a Client](../blob/master/readme.md).
+If you want to add a client please read [How to add a Client](../How-to-add-a-Client).
 
 ## Add the Wifi Credentials
 
