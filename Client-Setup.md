@@ -28,8 +28,8 @@ You can adapt the code to your use in a few lines:
 2. `#define debugmode` in line 7 of `Arduino.ino`  
    Here you can enable the debugmode for some more debug information at the Serial Monitor of the Arduino IDE. If you want to enable it make sure that line 7 says `#define debugmode`, if you want it disabled `//#define debugmode`.
 3. `#define reset_authcode` in line 8 of `Arduino.ino`  
-   This line must say `//#define resetauthcode`.  
-   If you need to remove the authcode for some reason (e.g. you want to use ESP32 for another project) this line must say "#define resetauthcode". Warning: If you have activated the reset function the program only resets the authcode.
+   This line must say `//#define reset_authcode`.  
+   If you need to remove the authcode for some reason (e.g. you want to use ESP32 for another project) this line must say "#define reset_authcode". Warning: If you have activated the reset function the program only resets the authcode.
 
 ### Client Specific Adjustments
 
