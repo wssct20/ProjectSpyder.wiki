@@ -1,4 +1,8 @@
-## Client Setup
+# Client Setup
+
+If you want to add a client please read [How to add a Client](../blob/master/readme.md).
+
+## Add the Wifi Credentials
 
 Add a file named `WifiCredentials.h` inside the folder `Arduino`. Put these contents inside it:
 ```
@@ -12,3 +16,21 @@ You also need to replace `SERVERHOSTNAMEORIPADDRESS` with the server hostname or
 if the Router is not capable of forwarding such requests. 
 Most of the time the hostname will work just fine.
 If you are using an IP address though, please ensure it is static.
+
+## Adjusting the code
+
+You can adapt the code to your use in a few lines:
+
+### General Adjusments
+
+1. `const String type = "TYPE";` in line 5 of `Arduino.ino`  
+   Here you must enter the type of your client. Replace for that `TYPE` with the name of your type. E.g. `const String type = "button";` for a Button.
+2. `#define debugmode` in line 7 of `Arduino.ino`  
+   Here you can enable the debugmode. If you want to enable it make sure that line 7 says `#define debugmode`, if you want it disabled `//#define debugmode`.
+3. `#define reset_authcode` in line 8 of `Arduino.ino`  
+   This line must say `//#define resetauthcode`.  
+   If you need to remove the authcode for some reason (e.g. you want to use ESP32 for another project) this line must say "#define resetauthcode". Warning: If you have activated the reset function the program only resets the authcode.
+
+### Client Specific Adjustments
+
+Coming soon.
