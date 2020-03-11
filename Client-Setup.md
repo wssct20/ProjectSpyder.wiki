@@ -1,6 +1,6 @@
 # Client Setup
 
-If you want to add a client please read [How to add a Client](../wiki/How-To-Add-A-Client).
+If you want to add a client please read [How To Add A Client](../wiki/How-To-Add-A-Client).
 
 ## Add the Wifi Credentials
 
