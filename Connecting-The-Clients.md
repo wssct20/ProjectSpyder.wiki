@@ -1,4 +1,5 @@
 # Connecting the Clients
+___Please note that these connections are only valid if you have not made any changes in the client code.___
 
 ## Client Overview
 
@@ -32,7 +33,7 @@
 | GND           | GND    |
 
 ### Addressable RGB-LED Strip
-Coming soon.
+_Coming soon._
 
 ### Color sensor
 | Client | ESP32  |
