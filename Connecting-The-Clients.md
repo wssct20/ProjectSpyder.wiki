@@ -1,1 +1,76 @@
 # Connecting the Clients
+
+## Client Overview
+
+| Sensors            | Actuators                 |
+|--------------------|---------------------------|
+| Button             | LED                       |
+| Color Sensor       | RGB-LED                   |
+| Rotation Sensor    | Addressable RGB-LED Strip |
+| Temperature Sensor | Digital Output            |
+
+## Connection of the individual clients
+
+### Button
+| Client | ESP32 |
+|--------|-------|
+| Pin1   | GPIO4 |
+| Pin2   | GND   |
+
+### LED
+| Client | ESP32 |
+|--------|-------|
+| +      | GPIO5 |
+| -      | GND   |
+
+### RGB-LED
+| Client        | ESP32  |
+|---------------|--------|
+| red channel   | GPIO19 |
+| green channel | GPIO18 |
+| blue channel  | GPIO5  |
+| GND           | GND    |
+
+### Addressable RGB-LED Strip
+Coming soon.
+
+### Color sensor
+| Client | ESP32  |
+|--------|--------|
+| LED    | GPIO23 |
+| INT    | -      |
+| SDA    | GPIO21 |
+| SCL    | GPIO22 |
+| 3V3    | -      |
+| GND    | GND    |
+| VIN    | 3V3    |
+
+###  Rotation Sensor
+| Client | ESP32  |
+|--------|--------|
+| Vin    | 3V3    |
+| 3vo    | -      |
+| GND    | GND    |
+| SDA    | GPIO21 |
+| SCL    | GPIO22 |
+| RST    | -      |
+| PS0    | -      |
+| PS1    | -      |
+| INT    | -      |
+| ADR    | -      |
+
+### Temperature Sensor
+| Client | ESP32 |
+|--------|-------|
+| +      | 3V3   |
+| -      | GND   |
+| out    | GPIO5 |
+
+### Digital Output
+| Client | ESP32 |
+|--------|-------|
+| +      | GPIO5 |
+| -      | GND   |
+
+---
+Coming soon.
