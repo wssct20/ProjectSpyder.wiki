@@ -7,7 +7,7 @@ If you want to connect a client pleas read [Connecting The Clients](../wiki/Conn
 ## Add the Wifi Credentials
 
 Add a file named `WifiCredentials.h` inside the folder `Arduino`. Put these contents inside it:
-```
+```C++
 const char * ssid = "WIFISSID";
 const char * password = "WIFIPASSWORD";
 const char * serverhostname = "SERVERHOSTNAMEORIPADDRESS";
