@@ -56,23 +56,35 @@ System internal Name: `rgbled`
 
 #### Addressable RGB-LED Strip
 
-Coming soon.
+System internal Name: `addressablergbledstrip`
+1. `#define datapin 5` in line 3 of `addressablergbledstrip.ino`  
+   Here you need to enter the pin which transmits the data to your led-strip.
+2. `#define ledcount 60*5` in line 4 of `addressablergbledstrip.ino`  
+   Here you need to enter the number of your leds at the led-strip.
 
 #### Color Sensor
 
-Coming soon.
+System internal Name: `rgbdetect`
+1. `#define detectledpin 23` in line 15 of `rgbdetect.ino`  
+   Here you need to enter the pin to which your sensor led is connected.
 
 #### Rotation Sensor
 
-Coming soon.
+System internal Name: `rotation`
+
+You do not need to make any adjustments here.
 
 #### Temperature Sensor
 
-Coming soon.
+System internal Name: `temperature`
+1. `#define datapin 5` in line 3 of `temperature.ino`  
+   Here you need to enter the pin which transmits the data to your sensor.
 
 #### Digital Output
 
-Coming soon.
+System internal Name: `digitaloutput`
+1. `#define output_pin 5` in line 2 of `digitaloutput.ino`  
+   Here you need to enter the pin which you want to control.
 
 ---
 There are already ideas for more clients, we will see what the future brings.
