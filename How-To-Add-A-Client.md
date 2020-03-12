@@ -104,3 +104,6 @@ _wiki coming soon._
 
 ### `jsonstructure`
 _wiki coming soon._
+
+---
+To get more information about the server communication look at [ProjectSpyder Interface Specification](../wiki/Server-Interface).
