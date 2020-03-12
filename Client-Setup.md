@@ -33,4 +33,37 @@ You can adapt the code to your use in a few lines:
 
 ### Client Specific Adjustments
 
+#### Button
+
 Coming soon.
+
+#### LED
+
+Coming soon.
+
+#### RGB-LED
+
+Coming soon.
+
+#### Addressable RGB-LED Strip
+
+Coming soon.
+
+#### Color Sensor
+
+Coming soon.
+
+#### Rotation Sensor
+
+Coming soon.
+
+#### Temperature Sensor
+
+Coming soon.
+
+#### Digital Output
+
+Coming soon.
+
+---
+There are already ideas for more clients, we will see what the future brings.
