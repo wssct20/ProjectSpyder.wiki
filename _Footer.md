@@ -1,0 +1,1 @@
+![alt text](https://github.com/wssct20/ProjectSpyder/blob/master/favicon.ico "ProjectSpyder Spyder") **ProjectSpyder wiki**
