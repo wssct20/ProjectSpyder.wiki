@@ -1,1 +1,1 @@
-### ProjectSpyder wiki
+![](https://github.com/wssct20/ProjectSpyder/blob/master/favicon.xcf) **ProjectSpyder wiki**
