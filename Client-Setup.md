@@ -35,15 +35,24 @@ You can adapt the code to your use in a few lines:
 
 #### Button
 
-Coming soon.
+System internal Name: `button`
+1. `#define buttonPin 4` in line 2 of `button.ino`  
+   Here you need to enter the pin to which your button is connected.
 
 #### LED
 
-Coming soon.
+System internal Name: `led`
+1. `#define led_pin 5` in line 2 of `led.ino`  
+   Here you need to enter the pin to which your led is connected.
 
 #### RGB-LED
 
-Coming soon.
+System internal Name: `rgbled`
+1. `const int pins[] = {19, 18, 5};` in line 2 of `rgbled.ino`  
+   Here you need to enter the pins to which your led is connected.  
+   The first digit of the Array contains the pin of the red channel,  
+   the second digit the pin of the green channel,  
+   and the third digit the pin of the blue channel.
 
 #### Addressable RGB-LED Strip
 
