@@ -73,4 +73,4 @@ Coming soon.
 | -      | GND   |
 
 ---
-Coming soon.
+There are already ideas for more clients, we will see what the future brings.
