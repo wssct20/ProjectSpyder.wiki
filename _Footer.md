@@ -1,1 +1,1 @@
-![alt text](https://github.com/wssct20/ProjectSpyder/blob/master/favicon.ico "ProjectSpyder favicon") **ProjectSpyder wiki**
+![ProjectSpyder Favicon](https://github.com/wssct20/ProjectSpyder/blob/master/favicon.ico) **ProjectSpyder Wiki**
