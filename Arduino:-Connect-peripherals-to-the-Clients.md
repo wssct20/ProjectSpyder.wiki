@@ -1,4 +1,3 @@
-# Connecting the Clients
 ___Please note that these connections are only valid if you have not made any changes in the client code.___
 
 ## Client Overview
