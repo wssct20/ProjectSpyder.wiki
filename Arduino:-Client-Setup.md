@@ -1,8 +1,8 @@
 This section explains how to setup and use our supplied Arduino Code.
 
 After setup you can look at 
-[how to connect peripherals to the client](Arduino:-Connect-peripherals-to-the-Clients) 
-or [how to add a client yourself using our code](Arduino:-Add-A-Client).
+[how to connect peripherals to the client](../Arduino:-Connect-peripherals-to-the-Clients) 
+or [how to add a client yourself using our code](../Arduino:-Add-A-Client).
 
 ## Add the Wifi Credentials
 
