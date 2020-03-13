@@ -16,8 +16,8 @@ You need to replace `WIFISSID` with the SSID of your wifi network.
 Then replace `WIFIPASSWORD` with the according password.
 You also need to replace `SERVERHOSTNAMEORIPADDRESS` with the server hostname or the IP Address of the server, 
 if the Router is not capable of forwarding such requests. 
-Most of the time the hostname will work just fine.
-If you are using an IP address though, please ensure it is static.
+Most of the time the hostname will work just fine. 
+If you do not know what to enter here, use `SpyderHub`, as this is the default hostname of the server.
 
 ## Adjusting the code
 
