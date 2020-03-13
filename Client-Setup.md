@@ -1,8 +1,6 @@
-# Client Setup
+This section explains how to use our supplied Arduino Code.
 
-If you want to connect a client please read [Connecting The Clients](../wiki/Connecting-The-Clients).
-
-If you want to add a client please read [How To Add A Client](../wiki/How-To-Add-A-Client).
+If you instead want to add a client to our Arduino code, please read [How To Add A Client](../wiki/How-To-Add-A-Client).
 
 ## Add the Wifi Credentials
 
