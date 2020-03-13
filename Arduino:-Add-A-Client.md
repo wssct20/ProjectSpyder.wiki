@@ -1,6 +1,4 @@
-# How To Add A Client
-
-## Add the new client in the system
+## Add the new client to our Arduino Code
 
 1. Insert your type in line 17 og `Arduino.ino` at the last position in the String `typesstring`. Each type name must be 25 characters long and may only consist of lower case letters.
 
