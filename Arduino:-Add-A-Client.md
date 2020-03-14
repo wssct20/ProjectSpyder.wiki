@@ -1,6 +1,6 @@
 ## Add the new client to our Arduino Code
 
-1. Insert your type in line 17 og `Arduino.ino` at the last position in the String `typesstring`. Each type name must be 25 characters long and may only consist of lower case letters.
+1. Insert your type in line 17 of `Arduino.ino` at the last position in the String `typesstring`. Each type name must be 25 characters long and may only consist of lower case letters.
 
 2. In `void setup()` you also need to insert your new type at the last position in the type switch:  
    ```C++
