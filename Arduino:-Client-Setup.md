@@ -53,7 +53,7 @@ System internal Name: `rgbled`
 1. `const int pins[] = {19, 18, 5};` in line 2 of `rgbled.ino`  
    Here you need to enter the pins to which your led is connected.  
    The first digit of the Array contains the pin of the red channel,  
-   the second digit the pin of the green channel,  
+   the second digit the pin of the green channel  
    and the third digit the pin of the blue channel.
 
 #### Addressable RGB-LED Strip
