@@ -87,21 +87,58 @@ Pauses the program for the amount of time (in seconds) specified as parameter. I
 Nothing
 
 ### `lightsleepgpio()`
-_wiki coming soon._
+#### Description
+Pauses the program for the amount of time (in seconds) specified as parameter. If the pause is longer than 10 seconds the ESP32 will go to light sleep. The delay is also stopped when a GPIO specified as a parameter is triggered.
+
+#### Syntax
+`lightsleepgpio(s, p, t)`
+
+#### Parameters
+`s`: The number of seconds to go to lightsleep. Allowed data types: `int`.
+`p`: The number of the pin which enables the wakeup. Allowed data types: `int`.
+`t`: The triggerlevel of the pin for wakeup. Allowed data types: `bool`.
+
+#### Returns
+Nothing
 
 ### `lightsleeptouch()`
 _This funktion maybe will be there soon._
 
 ### `hibernate()`
-_wiki coming soon._
+#### Description
+Go to hibernation for the amount of time (in seconds) specified as parameter. When the ESP32 wakes up, it resets.
+
+#### Syntax
+`hibernate(s)`
+
+#### Parameters
+`s`: The number of seconds to go to hibernation. Allowed data types: `int`.
+
+#### Returns
+Nothing
 
 ## Global variables you have to / can use
 
 ### `requesttimeout`
-_wiki coming soon._
+#### Description
+The server returns a requesttimeout with every request. The functions `getdata()` and `updatedata()` and `updatedata()` store this in the variable `requesttimeout`.
+
+#### Data type
+`int`
+
+#### Use
+At the end of `TYPEloop()` you should start the function `lightsleep` with the number of seconds stored in `requesttimeout`.
 
 ### `jsonstructure`
-_wiki coming soon._
+#### Description
+The server requires a basic structure of the client-specific JSON format when connecting. The function `pair()`, which is called if the client does not have a valid authcode, sends the basic structure stored in the variable `jsonstructure` to the server.
+
+#### Data type
+`String`
+
+#### Use
+In `TYPEsetup()` you have to write the client-specific JSON structure into the variable `jsonstructure`.
+
 
 ---
 To get more information about the server communication look at [ProjectSpyder Interface Specification](../wiki/Server-Interface).
