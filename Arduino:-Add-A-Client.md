@@ -108,7 +108,7 @@ _This funktion maybe will be there soon._
 
 ### `hibernate()`
 #### Description
-Go to hibernation for the amount of time (in seconds) specified as parameter. When the ESP32 wakes up, it resets.
+The ESP32 goes to hibernation for the amount of time (in seconds) specified as parameter. When it wakes up, it resets.
 
 #### Syntax
 `hibernate(s)`
