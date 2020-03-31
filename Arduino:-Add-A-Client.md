@@ -123,7 +123,7 @@ Nothing
 
 ### `requesttimeout`
 #### Description
-The server returns a requesttimeout with every request. The functions `getdata()` and `updatedata()` and `updatedata()` store this in the variable `requesttimeout`.
+The server returns a requesttimeout with every request. The functions `getdata()`, `putdata()` and `updatedata()` store this in the variable `requesttimeout`.
 
 #### Data type
 `int`
