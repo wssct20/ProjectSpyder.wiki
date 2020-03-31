@@ -88,14 +88,16 @@ Nothing
 
 ### `lightsleepgpio()`
 #### Description
-Pauses the program for the amount of time (in seconds) specified as parameter. If the pause is longer than 10 seconds the ESP32 will go to light sleep. The delay is also stopped when a GPIO specified as a parameter is triggered.
+Pauses the program and go to light sleep for the amount of time (in seconds) specified as parameter. The delay is also stopped when a GPIO specified as a parameter is triggered.
 
 #### Syntax
 `lightsleepgpio(s, p, t)`
 
 #### Parameters
 `s`: The number of seconds to go to lightsleep. Allowed data types: `int`.
+
 `p`: The number of the pin which enables the wakeup. Allowed data types: `int`.
+
 `t`: The triggerlevel of the pin for wakeup. Allowed data types: `bool`.
 
 #### Returns
