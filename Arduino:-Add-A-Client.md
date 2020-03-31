@@ -75,7 +75,7 @@ Nothing
 
 ### `lightsleep()`
 #### Description
-Pauses the program for the amount of time (in seconds) specified as parameter. If the pause is longer than 10 seconds ESP32 will go to light sleep. Verwenden Sie diese Funktion anstelle von `delay()`.
+Pauses the program for the amount of time (in seconds) specified as parameter. If the pause is longer than 10 seconds the ESP32 will go to light sleep. Use this function instead of `delay()`.
 
 #### Syntax
 `lightsleep(s)`
