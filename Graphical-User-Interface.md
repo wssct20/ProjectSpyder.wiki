@@ -1,7 +1,7 @@
 This page explains the functionality of the GUI.
 
 ## Login
-You will only need to login, if you have [[created a user|#Usermanagement]] beforehand.
+You will only need to login, if you have [created a user](#Usermanagement) beforehand.
 
 If you have to login, enter your username and password.
 
@@ -22,7 +22,7 @@ You will not need to connect clients manually
 as clients in the same network will automatically find the server 
 and pair themselves up.
 
-You will only need to [[configure the device|#Device-Configuration]].
+You will only need to [configure the device](#Device-Configuration).
 
 ### Device Configuration
 
