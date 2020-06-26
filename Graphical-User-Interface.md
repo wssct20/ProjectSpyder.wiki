@@ -1,7 +1,7 @@
 This page explains the functionality of the GUI.
 
 ## Login
-You will only need to login, if you have [created a user](#Usermanagement) beforehand.
+You will only need to login, if you have [created a user](#create-a-user) beforehand.
 
 If you have to login, enter your username and password.
 
