@@ -71,7 +71,7 @@ Next to an existing condition, press `Edit`.
 You now will be able to edit the condition in the same form 
 which is used to (create conditions)[#Create-a-condition]
 
-#### Delete conditions
+### Delete conditions
 
 Next to an existing condition, hit `Delete`.
 
