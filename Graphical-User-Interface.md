@@ -52,7 +52,7 @@ On the navigation bar, select `Conditions`.
 
 You will now see all currently active conditions.
 
-### Create a condition
+### Create conditions
 
 Below the conditions list, 
 you can see a form for creating conditions.
@@ -69,7 +69,7 @@ and all `THEN` parameters to create a condition.
 Next to an existing condition, press `Edit`.
 
 You now will be able to edit the condition in the same form 
-which is used to (create conditions)[#Create-a-condition]
+which is used to [create conditions](#Create-conditions)
 
 ### Delete conditions
 
@@ -100,4 +100,4 @@ Next to the user you want deleted, press the `Delete` button.
 ## Additional Information
 
 On the navigation bar, you will also find a link to our [[GitHub Repository|https://github.com/wssct20/ProjectSpyder]], 
-as well as the logout button
+as well as the logout button.
