@@ -52,7 +52,30 @@ On the navigation bar, select `Conditions`.
 
 You will now see all currently active conditions.
 
-_Conditions are still being worked on and will be available soon!_
+### Create a condition
+
+Below the conditions list, 
+you can see a form for creating conditions.
+
+Conditions are as simple as: 
+If this devices variable is this,
+let this devices variable be set to this.
+
+With the form you can fill in all `IF` parameters 
+and all `THEN` parameters to create a condition.
+
+### Edit conditions
+
+Next to an existing condition, press `Edit`.
+
+You now will be able to edit the condition in the same form 
+which is used to (create conditions)[#Create-a-condition]
+
+#### Delete conditions
+
+Next to an existing condition, hit `Delete`.
+
+Your condition is now in Android Hell.
 
 ## Usermanagement
 
