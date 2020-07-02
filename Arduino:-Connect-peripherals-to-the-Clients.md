@@ -32,7 +32,18 @@ ___Please note that these connections are only valid if you have not made any ch
 | GND           | GND    |
 
 ### Addressable RGB-LED Strip
-_Coming soon._
+| Client | ESP32  |
+|--------|--------|
+| +5V    | -      |
+| GND    | GND    |
+| Din    | GPIO5  |
+
+| Client | External power supply |
+|--------|-----------------------|
+| +5V    | 5V DC                 |
+| GND    | 0V DC                 |
+
+**⚠Pay attention to the current required by the Strip**
 
 ### Color sensor
 | Client | ESP32  |
