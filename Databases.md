@@ -30,6 +30,8 @@ id | int | unique client id | same id as in table devices | NOT NULL
 timestamp | bigint | timestamp of capture |  | NOT NULL
 data | text | data as in table device field data |  | 
 
+this table should be activated only if needed and should have some sort of control to not overflow storage
+
 ### conditions
 Name | Type | Description | Particularities | SQL specific
 --- | --- | --- | --- | ---
