@@ -1,5 +1,6 @@
 ## List of databases within the  MySQL server:
 
+### Overview
 Purpose|MySQL table name
 ---|---
 Paired devices|devices
@@ -10,35 +11,43 @@ generic GUI settings|guisettings
 GUI user login data and user settings|guiusers
 
 
-table devices:
-Name|id|name|type|ipaddress|lastact|pairtime|authcode|data
----|---|---|---|---|---|---|---|---
-Type|int|text|text|text|bigint|bigint|text|text
-Description|makes client unique|device name|device type|IP Address|last activity timestamp|pair timestamp|authentication code of the device|A json encoded string containing all information about the client.
-Particularities|automatic increment|to be set by user||gets updated on every interaction with the system|gets updated on every interaction with the system|never gets changed after pairing|never gets changed|
-SQL specific|NOT NULL||NOT NULL|NOT NULL|NOT NULL|NOT NULL|NOT NULL||AUTO_INCREMENT|PRIMARY KEY
+### devices
+Name | Type | Description | Particularities | SQL specific
+--- | --- | --- | --- | ---
+id | int | makes client unique | automatic increment | NOT NULL AUTO_INCREMENT PRIMARY_KEY
+name | text | device name | to be set by user | 
+type | text | device type |  | NOT NULL
+ipaddress | text | IP Address | gets updated on every interaction with the system | NOT NULL
+lastact | bigint | last activity timestamp | gets updated on every interaction with the system | NOT NULL
+pairtime | bigint | pair timestamp | never gets changed after pairing | NOT NULL
+authcode | text | authentication code of the device | never gets changed | NOT NULL
+data | text | A json encoded string containing all information about the client. |  | 
 
-table history:
-Name|id|timestamp|data
----|---|---|---
-Type|int|bigint|text
-Description|unique client id|timestamp of capture|data as in table device field data
-Particularities|same id as in table devices||
-SQL specific|NOT NULL|NOT NULL|
+### history
+Name | Type | Description | Particularities | SQL specific
+--- | --- | --- | --- | ---
+id | int | unique client id | same id as in table devices | NOT NULL
+timestamp | bigint | timestamp of capture |  | NOT NULL
+data | text | data as in table device field data |  | 
 
-table conditions:
-Name|id|name|ifid|ifvar|ifvalue|thenid|thenvar|thenvalue
----|---|---|---|---|---|---|---|---
-Type|int|text|int|text|text|int|text|text
-Description|condition id|user choosable name for this condition|client id for condition|condition variable name|condition variable value|client id of following action device|condition variable name|condition variable value|makes condition unique
-Particularities|automatic increment||same id as in table devices|||same id as in table devices||
-SQL specific|NOT NULL AUTO_INCREMENT PRIMARY KEY||NOT NULL|NOT NULL|NOT NULL|NOT NULL|NOT NULL|NOT NULL
+### conditions
+Name | Type | Description | Particularities | SQL specific
+--- | --- | --- | --- | ---
+id | int | makes condition unique | automatic increment | NOT NULL AUTO_INCREMENT PRIMARY KEY
+name | text | user choosable name for this condition |  | 
+ifid | int | client id for condition | same id as in table devices | NOT NULL
+ifvar | text | condition variable name |  | NOT NULL
+ifvalue | text | condition variable value |  | NOT NULL
+thenid | int | client id of following action device | same id as in table devices | NOT NULL
+thenvar | text | condition variable name |  | NOT NULL
+thenvalue | text | condition variable value |  | NOT NULL
 
+### guiusers
 
-table guiusers:
-Name|id|name|pass|role|color
----|---|---|---|---|---
-Type|int|text|text|text|text
-Description|user id|user name|password, hashed|role of user, can be admin, user or guest|user chosen gui color
-Particularities|automatic increment||||
-SQL specific|NOT NULL AUTO_INCREMENT PRIMARY KEY|NOT NULL|NOT NULL|NOT NULL|
+Name | Type | Description | Particularities | SQL specific
+--- | --- | --- | --- | ---
+id | int | user id | automatic increment | NOT NULL AUTO_INCREMENT PRIMARY KEY
+name | text | user name |  | NOT NULL
+pass | text | password, hashed |  | NOT NULL
+role | text | role of user, can be admin, user or guest |  | NOT NULL
+color | text | user chosen gui color |  | 
