@@ -43,7 +43,7 @@ requesttype | Description
 ----------- | -----------
 `GET` | Acquire all saved data.
 `PUT` | Set the entire saved data, overwrites everything on the server.
-`UPDATE` | Update saved data, merging new data with already the already existing data on the server. On conflict, existing data gets overwritten.
+`UPDATE` | Update saved data, merging new data with the already existing data on the server. On conflict, existing data gets overwritten.
 
 There will be more requesttypes in the future, as the system gets more complex.
 
